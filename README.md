@@ -25,12 +25,3 @@ The whole pipeline is in one notebook, `B142_Data_Integration`, split into parts
    and the data guide (.xlsx) to the volume `b142.road_safety.raw`.
 2. Run the notebook with Run all. It installs `openpyxl` with `%pip` at the start to read the data guide.
 
-## Results
-
-Integrated Parquet (62.6 MB) against the three raw CSV files (255.1 MB). Query timings at this size
-(about 650,000 rows) were within noise, so no speed advantage is claimed.
-
-![Fatal or serious share by year](figures/fig1_ksi_by_year.png)
-![Casualties by hour of day](figures/fig2_casualties_by_hour.png)
-![Fatal or serious share by light conditions](figures/fig3_light_conditions.png)
-![Fatal or serious share by casualty type](figures/fig4_casualty_type.png)
